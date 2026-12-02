@@ -1,0 +1,1280 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carlcare Facebook 周报 / Carlcare Facebook Weekly Report</title>
+  <meta name="description" content="Carlcare Facebook 周报。已结束的完整 Meta 周（周一至周日，美国太平洋时间）。">
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --panel: #ffffff;
+      --text: #152033;
+      --muted: #667085;
+      --line: #d8dee8;
+      --blue: #1f5eff;
+      --green: #15803d;
+      --amber: #b7791f;
+      --red: #b42318;
+      --ink: #0f172a;
+      --soft-blue: #edf3ff;
+      --soft-green: #eaf7ef;
+      --soft-amber: #fff7e6;
+      --shadow: 0 12px 30px rgba(15, 23, 42, .07);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    .week-anchors { position: absolute; width: 1px; height: 1px; overflow: hidden; }
+    .shell { max-width: 1480px; margin: 0 auto; padding: 28px 28px 48px; }
+    header {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 24px;
+      align-items: end;
+      margin-bottom: 20px;
+    }
+    h1 { margin: 0; font-size: 28px; line-height: 1.15; letter-spacing: 0; }
+    .subtitle { margin-top: 8px; color: var(--muted); max-width: 720px; }
+    .nav-links { margin-top: 10px; display: flex; gap: 14px; flex-wrap: wrap; }
+    .controls { display: flex; gap: 10px; align-items: center; justify-content: flex-end; flex-wrap: wrap; }
+    .label { color: var(--muted); font-size: 13px; }
+    .grid { display: grid; gap: 16px; }
+    .kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-bottom: 16px; }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+    }
+    .kpi { padding: 16px; min-height: 124px; }
+    .bi { display: inline-grid; gap: 1px; align-items: start; }
+    .bi .en { color: var(--muted); font-size: 11px; font-weight: 500; }
+    .value { margin-top: 10px; font-size: 30px; line-height: 1; font-weight: 760; color: var(--ink); font-variant-numeric: tabular-nums; }
+    .value.up { color: var(--green); }
+    .value.down { color: var(--red); }
+    .delta { margin-top: 10px; font-size: 13px; color: var(--muted); }
+    .delta.up { color: var(--green); }
+    .delta.down { color: var(--red); }
+    .panel { padding: 18px; margin-bottom: 16px; }
+    .panel-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 12px; flex-wrap: wrap; }
+    h2 { margin: 0; font-size: 18px; letter-spacing: 0; }
+    .hint { color: var(--muted); font-size: 12px; }
+    .meta-strip { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 12px; color: var(--muted); }
+    .pill {
+      padding: 5px 9px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #fff;
+      color: var(--text);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      white-space: nowrap;
+    }
+    .controls a.pill { height: 36px; }
+    a.pill.on {
+      border-color: var(--blue);
+      color: var(--blue);
+      background: var(--soft-blue);
+      font-weight: 650;
+    }
+    a.pill:focus-visible, a.back:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+    .source { margin: 0 0 16px; color: var(--muted); font-size: 12px; }
+    .highlight { margin: 0; line-height: 1.7; }
+    .method { margin: 0; color: var(--text); line-height: 1.7; }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; -webkit-overflow-scrolling: touch; }
+    table { width: 100%; border-collapse: collapse; min-width: 980px; }
+    th, td { padding: 9px 10px; border-bottom: 1px solid #e8edf5; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    th { position: sticky; top: 0; background: #f8fafc; color: #475467; font-size: 12px; z-index: 1; }
+    td:first-child, th:first-child { text-align: left; position: sticky; left: 0; z-index: 2; }
+    td:first-child { background: #fff; }
+    th:first-child { background: #f8fafc; z-index: 3; }
+    tr:hover td { background: #f8fbff; }
+    .account { font-weight: 650; color: var(--ink); }
+    tfoot th, tfoot td { background: #f8fafc; font-weight: 650; border-top: 2px solid var(--line); border-bottom: 0; }
+    tfoot th { text-align: left; position: sticky; left: 0; z-index: 2; }
+    .badge { display: inline-block; padding: 2px 7px; border-radius: 999px; font-size: 12px; background: #f3f5f8; color: var(--text); }
+    .badge.good { background: var(--soft-green); color: var(--green); }
+    .badge.risk { background: #fff1f0; color: var(--red); }
+    .footer { margin-top: 8px; color: var(--muted); font-size: 12px; display: flex; gap: 14px; flex-wrap: wrap; }
+    a.back { color: var(--blue); text-decoration: none; font-weight: 650; }
+    a.back:hover { text-decoration: underline; }
+    .sr {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      border: 0;
+    }
+    body:not(.js):has(#week-2026-11-16_2026-11-22:target) .week-panel { display: none !important; }
+    body:not(.js):has(#week-2026-11-16_2026-11-22:target) .week-panel[data-week="2026-11-16_2026-11-22"] { display: block !important; }
+    body:not(.js):has(#week-2026-11-16_2026-11-22:target) #weekNav a.week-pill { border-color: var(--line); color: var(--text); background: #fff; font-weight: 500; }
+    body:not(.js):has(#week-2026-11-16_2026-11-22:target) #weekNav a.week-pill[data-week-btn="2026-11-16_2026-11-22"] { border-color: var(--blue); color: var(--blue); background: var(--soft-blue); font-weight: 650; }
+    body:not(.js):has(#week-2026-11-09_2026-11-15:target) .week-panel { display: none !important; }
+    body:not(.js):has(#week-2026-11-09_2026-11-15:target) .week-panel[data-week="2026-11-09_2026-11-15"] { display: block !important; }
+    body:not(.js):has(#week-2026-11-09_2026-11-15:target) #weekNav a.week-pill { border-color: var(--line); color: var(--text); background: #fff; font-weight: 500; }
+    body:not(.js):has(#week-2026-11-09_2026-11-15:target) #weekNav a.week-pill[data-week-btn="2026-11-09_2026-11-15"] { border-color: var(--blue); color: var(--blue); background: var(--soft-blue); font-weight: 650; }
+    body:not(.js):has(#week-2026-11-02_2026-11-08:target) .week-panel { display: none !important; }
+    body:not(.js):has(#week-2026-11-02_2026-11-08:target) .week-panel[data-week="2026-11-02_2026-11-08"] { display: block !important; }
+    body:not(.js):has(#week-2026-11-02_2026-11-08:target) #weekNav a.week-pill { border-color: var(--line); color: var(--text); background: #fff; font-weight: 500; }
+    body:not(.js):has(#week-2026-11-02_2026-11-08:target) #weekNav a.week-pill[data-week-btn="2026-11-02_2026-11-08"] { border-color: var(--blue); color: var(--blue); background: var(--soft-blue); font-weight: 650; }
+    @media (max-width: 1100px) {
+      header { grid-template-columns: 1fr; }
+      .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .controls { justify-content: flex-start; }
+    }
+    @media (max-width: 640px) {
+      .shell { padding: 18px 14px 32px; }
+      h1 { font-size: 24px; }
+      .kpis { grid-template-columns: 1fr; }
+      .value { font-size: 26px; }
+    }
+  </style>
+</head>
+<body data-latest="2026-11-16_2026-11-22">
+  <div class="week-anchors" aria-hidden="true">
+  <span id="week-2026-11-16_2026-11-22"></span>
+  <span id="week-2026-11-09_2026-11-15"></span>
+  <span id="week-2026-11-02_2026-11-08"></span>
+  </div>
+  <div class="shell">
+    <header>
+      <div>
+        <h1>Carlcare Facebook 周报 / Weekly Report</h1>
+        <div class="subtitle">已结束的完整 Meta 周，覆盖 27 个 Carlcare Facebook 主页。默认显示最近一周。 / Completed Meta weeks for 27 Carlcare Facebook pages. The latest week is shown first.</div>
+        <div class="nav-links">
+          <a class="back" href="../../index.html">每日数据看板</a>
+          <a class="back" href="../../posts.html">每日发帖看板</a>
+        </div>
+      </div>
+      <div class="controls" id="weekNav">
+        <span class="label">周次 / Week</span><a class="pill" id="latestLink" href="#week-2026-11-16_2026-11-22">最新 / Latest</a><a class="pill week-pill on" href="#week-2026-11-16_2026-11-22" data-week-btn="2026-11-16_2026-11-22" aria-current="page">2026年11月16日–22日</a><a class="pill week-pill" href="#week-2026-11-09_2026-11-15" data-week-btn="2026-11-09_2026-11-15">2026年11月9日–15日</a><a class="pill week-pill" href="#week-2026-11-02_2026-11-08" data-week-btn="2026-11-02_2026-11-08">2026年11月2日–8日</a>
+      </div>
+    </header>
+
+    <section class="week-panel" data-week="2026-11-16_2026-11-22">
+      <div class="meta-strip">
+        <span class="pill">2026年11月16日–22日</span>
+        <span class="pill">16–22 November 2026</span>
+        <span class="pill">2026-11-16 – 2026-11-22</span>
+        <span class="pill">对比周 / Vs 2026-11-09 – 2026-11-15</span>
+        <span class="pill">27 个主页 / 27 pages</span>
+        <span class="pill">周一至周日 · 美国太平洋时间 / Mon–Sun, US Pacific</span>
+      </div>
+      <p class="source">数据来源 / Source: Delivered in chat on 2026-11-30 10:24 Asia/Shanghai (t203s898)</p>
+      <section class="grid kpis" aria-label="2026年11月16日–22日">
+        <article class="card kpi">
+        <div class="label"><span class="bi"><span>曝光</span><span class="en">Views</span></span></div>
+        <div class="value">450,044</div>
+        <div class="delta">上周 / Prev. week 505,653</div>
+      </article>
+<article class="card kpi">
+        <div class="label"><span class="bi"><span>周环比</span><span class="en">Week over Week</span></span></div>
+        <div class="value down">-11.0%</div>
+        <div class="delta down">对比 / Vs 2026-11-09 – 2026-11-15</div>
+      </article>
+<article class="card kpi">
+        <div class="label"><span class="bi"><span>新增关注</span><span class="en">New Follows</span></span></div>
+        <div class="value">1,324</div>
+        <div class="delta">本周新增 / New this week</div>
+      </article>
+<article class="card kpi">
+        <div class="label"><span class="bi"><span>取关</span><span class="en">Unfollows</span></span></div>
+        <div class="value">1,442</div>
+        <div class="delta">本周取关 / Unfollows this week</div>
+      </article>
+<article class="card kpi">
+        <div class="label"><span class="bi"><span>净增关注</span><span class="en">Net Follows</span></span></div>
+        <div class="value down">-118</div>
+        <div class="delta down">新增 1,324 · 取关 1,442</div>
+      </article>
+<article class="card kpi">
+        <div class="label"><span class="bi"><span>总关注</span><span class="en">Total Followers</span></span></div>
+        <div class="value">2,548,772</div>
+        <div class="delta">该周最后一天 / Last day of the week</div>
+      </article>
+      </section>
+      <section class="card panel">
+        <div class="panel-head">
+          <h2>本周要点 / Highlights</h2>
+        </div>
+        <p class="highlight">在本周 Views 不低于 2,000 的主页中，涨幅最大的是尼日利亚（6,923 → 31,747，+358.6%）、津巴布韦（1,007 → 3,968，+294.0%）、缅甸（1,619 → 5,643，+248.5%）。跌幅最大的是赞比亚（51,615 → 4,866，-90.6%）、埃及（20,044 → 8,630，-56.9%）、孟加拉（82,246 → 37,158，-54.8%）。取关超过新增关注的主页共 14 个，净减最多的是印度（新增 53、取关 225，净增 -172）、孟加拉（新增 138、取关 209，净增 -71）、尼日利亚（新增 142、取关 201，净增 -59）。</p>
+      </section>
+      <section class="card panel">
+        <div class="panel-head">
+          <h2>分主页明细 / Page Breakdown</h2>
+          <span class="hint">27 个主页，列与顺序与已交付周报一致 / 27 pages, same columns and order as the delivered report</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption class="sr">2026年11月16日–22日，27 个主页</caption>
+            <thead>
+              <tr>
+                <th scope="col"><span class="bi"><span>国家/地区</span><span class="en">Country</span></span></th>
+                <th scope="col"><span class="bi"><span>曝光</span><span class="en">Views</span></span></th>
+                <th scope="col"><span class="bi"><span>上周曝光</span><span class="en">Prev. Views</span></span></th>
+                <th scope="col"><span class="bi"><span>周环比</span><span class="en">WoW</span></span></th>
+                <th scope="col"><span class="bi"><span>新增关注</span><span class="en">New Follows</span></span></th>
+                <th scope="col"><span class="bi"><span>取关</span><span class="en">Unfollows</span></span></th>
+                <th scope="col"><span class="bi"><span>净增关注</span><span class="en">Net Follows</span></span></th>
+                <th scope="col"><span class="bi"><span>总关注</span><span class="en">Total Followers</span></span></th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr>
+            <td class="account">印度</td>
+            <td>234,255</td>
+            <td>236,648</td>
+            <td><span class="badge risk">-1.0%</span></td>
+            <td>53</td>
+            <td>225</td>
+            <td><span class="badge risk">-172</span></td>
+            <td>245,246</td>
+          </tr>
+          <tr>
+            <td class="account">孟加拉</td>
+            <td>37,158</td>
+            <td>82,246</td>
+            <td><span class="badge risk">-54.8%</span></td>
+            <td>138</td>
+            <td>209</td>
+            <td><span class="badge risk">-71</span></td>
+            <td>222,255</td>
+          </tr>
+          <tr>
+            <td class="account">乌干达</td>
+            <td>36,606</td>
+            <td>44,051</td>
+            <td><span class="badge risk">-16.9%</span></td>
+            <td>133</td>
+            <td>69</td>
+            <td><span class="badge good">+64</span></td>
+            <td>95,524</td>
+          </tr>
+          <tr>
+            <td class="account">尼日利亚</td>
+            <td>31,747</td>
+            <td>6,923</td>
+            <td><span class="badge good">+358.6%</span></td>
+            <td>142</td>
+            <td>201</td>
+            <td><span class="badge risk">-59</span></td>
+            <td>278,107</td>
+          </tr>
+          <tr>
+            <td class="account">喀麦隆</td>
+            <td>17,702</td>
+            <td>9,387</td>
+            <td><span class="badge good">+88.6%</span></td>
+            <td>42</td>
+            <td>28</td>
+            <td><span class="badge good">+14</span></td>
+            <td>52,767</td>
+          </tr>
+          <tr>
+            <td class="account">菲律宾</td>
+            <td>16,836</td>
+            <td>15,088</td>
+            <td><span class="badge good">+11.6%</span></td>
+            <td>142</td>
+            <td>63</td>
+            <td><span class="badge good">+79</span></td>
+            <td>81,279</td>
+          </tr>
+          <tr>
+            <td class="account">全球</td>
+            <td>14,238</td>
+            <td>9,437</td>
+            <td><span class="badge good">+50.9%</span></td>
+            <td>213</td>
+            <td>111</td>
+            <td><span class="badge good">+102</span></td>
+            <td>138,192</td>
+          </tr>
+          <tr>
+            <td class="account">肯尼亚</td>
+            <td>11,869</td>
+            <td>4,989</td>
+            <td><span class="badge good">+137.9%</span></td>
+            <td>68</td>
+            <td>80</td>
+            <td><span class="badge risk">-12</span></td>
+            <td>159,735</td>
+          </tr>
+          <tr>
+            <td class="account">埃及</td>
+            <td>8,630</td>
+            <td>20,044</td>
+            <td><span class="badge risk">-56.9%</span></td>
+            <td>101</td>
+            <td>103</td>
+            <td><span class="badge risk">-2</span></td>
+            <td>262,353</td>
+          </tr>
+          <tr>
+            <td class="account">巴基斯坦</td>
+            <td>6,180</td>
+            <td>3,993</td>
+            <td><span class="badge good">+54.8%</span></td>
+            <td>22</td>
+            <td>63</td>
+            <td><span class="badge risk">-41</span></td>
+            <td>179,376</td>
+          </tr>
+          <tr>
+            <td class="account">缅甸</td>
+            <td>5,643</td>
+            <td>1,619</td>
+            <td><span class="badge good">+248.5%</span></td>
+            <td>11</td>
+            <td>3</td>
+            <td><span class="badge good">+8</span></td>
+            <td>5,776</td>
+          </tr>
+          <tr>
+            <td class="account">赞比亚</td>
+            <td>4,866</td>
+            <td>51,615</td>
+            <td><span class="badge risk">-90.6%</span></td>
+            <td>29</td>
+            <td>35</td>
+            <td><span class="badge risk">-6</span></td>
+            <td>49,365</td>
+          </tr>
+          <tr>
+            <td class="account">玻利维亚</td>
+            <td>4,235</td>
+            <td>2,129</td>
+            <td><span class="badge good">+98.9%</span></td>
+            <td>27</td>
+            <td>6</td>
+            <td><span class="badge good">+21</span></td>
+            <td>2,501</td>
+          </tr>
+          <tr>
+            <td class="account">津巴布韦</td>
+            <td>3,968</td>
+            <td>1,007</td>
+            <td><span class="badge good">+294.0%</span></td>
+            <td>31</td>
+            <td>5</td>
+            <td><span class="badge good">+26</span></td>
+            <td>1,563</td>
+          </tr>
+          <tr>
+            <td class="account">印尼</td>
+            <td>3,162</td>
+            <td>1,790</td>
+            <td><span class="badge good">+76.6%</span></td>
+            <td>30</td>
+            <td>29</td>
+            <td><span class="badge good">+1</span></td>
+            <td>67,444</td>
+          </tr>
+          <tr>
+            <td class="account">加纳</td>
+            <td>2,980</td>
+            <td>6,027</td>
+            <td><span class="badge risk">-50.6%</span></td>
+            <td>17</td>
+            <td>41</td>
+            <td><span class="badge risk">-24</span></td>
+            <td>157,225</td>
+          </tr>
+          <tr>
+            <td class="account">泰国</td>
+            <td>2,642</td>
+            <td>2,664</td>
+            <td><span class="badge risk">-0.8%</span></td>
+            <td>27</td>
+            <td>20</td>
+            <td><span class="badge good">+7</span></td>
+            <td>37,302</td>
+          </tr>
+          <tr>
+            <td class="account">厄瓜多尔</td>
+            <td>1,726</td>
+            <td>684</td>
+            <td><span class="badge good">+152.3%</span></td>
+            <td>18</td>
+            <td>2</td>
+            <td><span class="badge good">+16</span></td>
+            <td>4,382</td>
+          </tr>
+          <tr>
+            <td class="account">埃塞俄比亚</td>
+            <td>1,622</td>
+            <td>1,727</td>
+            <td><span class="badge risk">-6.1%</span></td>
+            <td>25</td>
+            <td>32</td>
+            <td><span class="badge risk">-7</span></td>
+            <td>87,815</td>
+          </tr>
+          <tr>
+            <td class="account">坦桑尼亚</td>
+            <td>1,252</td>
+            <td>1,470</td>
+            <td><span class="badge risk">-14.8%</span></td>
+            <td>3</td>
+            <td>12</td>
+            <td><span class="badge risk">-9</span></td>
+            <td>73,300</td>
+          </tr>
+          <tr>
+            <td class="account">阿尔及利亚</td>
+            <td>934</td>
+            <td>722</td>
+            <td><span class="badge good">+29.4%</span></td>
+            <td>21</td>
+            <td>16</td>
+            <td><span class="badge good">+5</span></td>
+            <td>17,379</td>
+          </tr>
+          <tr>
+            <td class="account">哥伦比亚</td>
+            <td>640</td>
+            <td>222</td>
+            <td><span class="badge good">+188.3%</span></td>
+            <td>4</td>
+            <td>3</td>
+            <td><span class="badge good">+1</span></td>
+            <td>1,403</td>
+          </tr>
+          <tr>
+            <td class="account">卢旺达</td>
+            <td>387</td>
+            <td>427</td>
+            <td><span class="badge risk">-9.4%</span></td>
+            <td>3</td>
+            <td>1</td>
+            <td><span class="badge good">+2</span></td>
+            <td>6,382</td>
+          </tr>
+          <tr>
+            <td class="account">科特迪瓦</td>
+            <td>330</td>
+            <td>472</td>
+            <td><span class="badge risk">-30.1%</span></td>
+            <td>14</td>
+            <td>43</td>
+            <td><span class="badge risk">-29</span></td>
+            <td>231,806</td>
+          </tr>
+          <tr>
+            <td class="account">摩洛哥</td>
+            <td>319</td>
+            <td>145</td>
+            <td><span class="badge good">+120.0%</span></td>
+            <td>9</td>
+            <td>38</td>
+            <td><span class="badge risk">-29</span></td>
+            <td>85,384</td>
+          </tr>
+          <tr>
+            <td class="account">突尼斯</td>
+            <td>107</td>
+            <td>46</td>
+            <td><span class="badge good">+132.6%</span></td>
+            <td>0</td>
+            <td>2</td>
+            <td><span class="badge risk">-2</span></td>
+            <td>2,417</td>
+          </tr>
+          <tr>
+            <td class="account">马来西亚</td>
+            <td>10</td>
+            <td>81</td>
+            <td><span class="badge risk">-87.7%</span></td>
+            <td>1</td>
+            <td>2</td>
+            <td><span class="badge risk">-1</span></td>
+            <td>2,494</td>
+          </tr>
+            </tbody>
+            <tfoot>
+          <tr>
+            <th scope="row">合计 / Total</th>
+            <td>450,044</td>
+            <td>505,653</td>
+            <td><span class="badge risk">-11.0%</span></td>
+            <td>1,324</td>
+            <td>1,442</td>
+            <td><span class="badge risk">-118</span></td>
+            <td>2,548,772</td>
+          </tr>
+            </tfoot>
+          </table>
+        </div>
+      </section>
+    </section>
+    <section class="week-panel" data-week="2026-11-09_2026-11-15" hidden>
+      <div class="meta-strip">
+        <span class="pill">2026年11月9日–15日</span>
+        <span class="pill">9–15 November 2026</span>
+        <span class="pill">2026-11-09 – 2026-11-15</span>
+        <span class="pill">对比周 / Vs 2026-11-02 – 2026-11-08</span>
+        <span class="pill">27 个主页 / 27 pages</span>
+        <span class="pill">周一至周日 · 美国太平洋时间 / Mon–Sun, US Pacific</span>
+      </div>
+      <p class="source">数据来源 / Source: Delivered in chat on 2026-11-23 10:16 Asia/Shanghai</p>
+      <section class="grid kpis" aria-label="2026年11月9日–15日">
+        <article class="card kpi">
+        <div class="label"><span class="bi"><span>曝光</span><span class="en">Views</span></span></div>
+        <div class="value">505,653</div>
+        <div class="delta">上周 / Prev. week 839,503</div>
+      </article>
+<article class="card kpi">
+        <div class="label"><span class="bi"><span>周环比</span><span class="en">Week over Week</span></span></div>
+        <div class="value down">-39.8%</div>
+        <div class="delta down">对比 / Vs 2026-11-02 – 2026-11-08</div>
+      </article>
+<article class="card kpi">
+        <div class="label"><span class="bi"><span>新增关注</span><span class="en">New Follows</span></span></div>
+        <div class="value">1,665</div>
+        <div class="delta">本周新增 / New this week</div>
+      </article>
+<article class="card kpi">
+        <div class="label"><span class="bi"><span>取关</span><span class="en">Unfollows</span></span></div>
+        <div class="value">1,247</div>
+        <div class="delta">本周取关 / Unfollows this week</div>
+      </article>
+<article class="card kpi">
+        <div class="label"><span class="bi"><span>净增关注</span><span class="en">Net Follows</span></span></div>
+        <div class="value up">+418</div>
+        <div class="delta up">新增 1,665 · 取关 1,247</div>
+      </article>
+<article class="card kpi">
+        <div class="label"><span class="bi"><span>总关注</span><span class="en">Total Followers</span></span></div>
+        <div class="value">2,550,245</div>
+        <div class="delta">该周最后一天 / Last day of the week</div>
+      </article>
+      </section>
+      <section class="card panel">
+        <div class="panel-head">
+          <h2>本周要点 / Highlights</h2>
+        </div>
+        <p class="highlight">在本周 Views 至少 2,000 的主页里，涨得最多的是赞比亚（1,517 涨到 51,615，+3302.4%），其次是加纳（+150.7%）和巴基斯坦（+59.1%）。降得最多的是尼日利亚（51,102 降到 6,923，-86.5%）、孟加拉（448,625 降到 82,246，-81.7%）和肯尼亚（-73.6%）。有 11 个主页取关比新增多。净减最多的是尼日利亚（新增 69、取关 208，净减 139），其次是印度（净减 56）、肯尼亚（净减 34）和巴基斯坦（净减 32）。印度本周 Views 涨了 24.0%，但取关 179 比新增 123 多。</p>
+      </section>
+      <section class="card panel">
+        <div class="panel-head">
+          <h2>分主页明细 / Page Breakdown</h2>
+          <span class="hint">27 个主页，列与顺序与已交付周报一致 / 27 pages, same columns and order as the delivered report</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption class="sr">2026年11月9日–15日，27 个主页</caption>
+            <thead>
+              <tr>
+                <th scope="col"><span class="bi"><span>国家/地区</span><span class="en">Country</span></span></th>
+                <th scope="col"><span class="bi"><span>曝光</span><span class="en">Views</span></span></th>
+                <th scope="col"><span class="bi"><span>上周曝光</span><span class="en">Prev. Views</span></span></th>
+                <th scope="col"><span class="bi"><span>周环比</span><span class="en">WoW</span></span></th>
+                <th scope="col"><span class="bi"><span>新增关注</span><span class="en">New Follows</span></span></th>
+                <th scope="col"><span class="bi"><span>取关</span><span class="en">Unfollows</span></span></th>
+                <th scope="col"><span class="bi"><span>净增关注</span><span class="en">Net Follows</span></span></th>
+                <th scope="col"><span class="bi"><span>总关注</span><span class="en">Total Followers</span></span></th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr>
+            <td class="account">印度</td>
+            <td>236,648</td>
+            <td>190,856</td>
+            <td><span class="badge good">+24.0%</span></td>
+            <td>123</td>
+            <td>179</td>
+            <td><span class="badge risk">-56</span></td>
+            <td>245,549</td>
+          </tr>
+          <tr>
+            <td class="account">孟加拉</td>
+            <td>82,246</td>
+            <td>448,625</td>
+            <td><span class="badge risk">-81.7%</span></td>
+            <td>265</td>
+            <td>192</td>
+            <td><span class="badge good">+73</span></td>
+            <td>222,481</td>
+          </tr>
+          <tr>
+            <td class="account">赞比亚</td>
+            <td>51,615</td>
+            <td>1,517</td>
+            <td><span class="badge good">+3302.4%</span></td>
+            <td>252</td>
+            <td>16</td>
+            <td><span class="badge good">+236</span></td>
+            <td>49,398</td>
+          </tr>
+          <tr>
+            <td class="account">乌干达</td>
+            <td>44,051</td>
+            <td>50,131</td>
+            <td><span class="badge risk">-12.1%</span></td>
+            <td>197</td>
+            <td>44</td>
+            <td><span class="badge good">+153</span></td>
+            <td>95,493</td>
+          </tr>
+          <tr>
+            <td class="account">埃及</td>
+            <td>20,044</td>
+            <td>13,820</td>
+            <td><span class="badge good">+45.0%</span></td>
+            <td>150</td>
+            <td>93</td>
+            <td><span class="badge good">+57</span></td>
+            <td>262,505</td>
+          </tr>
+          <tr>
+            <td class="account">菲律宾</td>
+            <td>15,088</td>
+            <td>24,518</td>
+            <td><span class="badge risk">-38.5%</span></td>
+            <td>143</td>
+            <td>66</td>
+            <td><span class="badge good">+77</span></td>
+            <td>81,246</td>
+          </tr>
+          <tr>
+            <td class="account">全球</td>
+            <td>9,437</td>
+            <td>11,401</td>
+            <td><span class="badge risk">-17.2%</span></td>
+            <td>211</td>
+            <td>81</td>
+            <td><span class="badge good">+130</span></td>
+            <td>138,137</td>
+          </tr>
+          <tr>
+            <td class="account">喀麦隆</td>
+            <td>9,387</td>
+            <td>8,897</td>
+            <td><span class="badge good">+5.5%</span></td>
+            <td>31</td>
+            <td>29</td>
+            <td><span class="badge good">+2</span></td>
+            <td>52,798</td>
+          </tr>
+          <tr>
+            <td class="account">尼日利亚</td>
+            <td>6,923</td>
+            <td>51,102</td>
+            <td><span class="badge risk">-86.5%</span></td>
+            <td>69</td>
+            <td>208</td>
+            <td><span class="badge risk">-139</span></td>
+            <td>278,347</td>
+          </tr>
+          <tr>
+            <td class="account">加纳</td>
+            <td>6,027</td>
+            <td>2,404</td>
+            <td><span class="badge good">+150.7%</span></td>
+            <td>38</td>
+            <td>39</td>
+            <td><span class="badge risk">-1</span></td>
+            <td>157,280</td>
+          </tr>
+          <tr>
+            <td class="account">肯尼亚</td>
+            <td>4,989</td>
+            <td>18,901</td>
+            <td><span class="badge risk">-73.6%</span></td>
+            <td>32</td>
+            <td>66</td>
+            <td><span class="badge risk">-34</span></td>
+            <td>159,847</td>
+          </tr>
+          <tr>
+            <td class="account">巴基斯坦</td>
+            <td>3,993</td>
+            <td>2,510</td>
+            <td><span class="badge good">+59.1%</span></td>
+            <td>17</td>
+            <td>49</td>
+            <td><span class="badge risk">-32</span></td>
+            <td>179,510</td>
+          </tr>
+          <tr>
+            <td class="account">泰国</td>
+            <td>2,664</td>
+            <td>2,723</td>
+            <td><span class="badge risk">-2.2%</span></td>
+            <td>23</td>
+            <td>19</td>
+            <td><span class="badge good">+4</span></td>
+            <td>37,317</td>
+          </tr>
+          <tr>
+            <td class="account">玻利维亚</td>
+            <td>2,129</td>
+            <td>1,454</td>
+            <td><span class="badge good">+46.4%</span></td>
+            <td>8</td>
+            <td>2</td>
+            <td><span class="badge good">+6</span></td>
+            <td>2,483</td>
+          </tr>
+          <tr>
+            <td class="account">印尼</td>
+            <td>1,790</td>
+            <td>1,704</td>
+            <td><span class="badge good">+5.0%</span></td>
+            <td>16</td>
+            <td>33</td>
+            <td><span class="badge risk">-17</span></td>
+            <td>67,510</td>
+          </tr>
+          <tr>
+            <td class="account">埃塞俄比亚</td>
+            <td>1,727</td>
+            <td>2,239</td>
+            <td><span class="badge risk">-22.9%</span></td>
+            <td>11</td>
+            <td>26</td>
+            <td><span class="badge risk">-15</span></td>
+            <td>87,837</td>
+          </tr>
+          <tr>
+            <td class="account">缅甸</td>
+            <td>1,619</td>
+            <td>1,381</td>
+            <td><span class="badge good">+17.2%</span></td>
+            <td>7</td>
+            <td>4</td>
+            <td><span class="badge good">+3</span></td>
+            <td>5,768</td>
+          </tr>
+          <tr>
+            <td class="account">坦桑尼亚</td>
+            <td>1,470</td>
+            <td>1,650</td>
+            <td><span class="badge risk">-10.9%</span></td>
+            <td>3</td>
+            <td>15</td>
+            <td><span class="badge risk">-12</span></td>
+            <td>73,321</td>
+          </tr>
+          <tr>
+            <td class="account">津巴布韦</td>
+            <td>1,007</td>
+            <td>1,234</td>
+            <td><span class="badge risk">-18.4%</span></td>
+            <td>6</td>
+            <td>5</td>
+            <td><span class="badge good">+1</span></td>
+            <td>1,535</td>
+          </tr>
+          <tr>
+            <td class="account">阿尔及利亚</td>
+            <td>722</td>
+            <td>860</td>
+            <td><span class="badge risk">-16.0%</span></td>
+            <td>18</td>
+            <td>14</td>
+            <td><span class="badge good">+4</span></td>
+            <td>17,401</td>
+          </tr>
+          <tr>
+            <td class="account">厄瓜多尔</td>
+            <td>684</td>
+            <td>497</td>
+            <td><span class="badge good">+37.6%</span></td>
+            <td>11</td>
+            <td>2</td>
+            <td><span class="badge good">+9</span></td>
+            <td>4,367</td>
+          </tr>
+          <tr>
+            <td class="account">科特迪瓦</td>
+            <td>472</td>
+            <td>439</td>
+            <td><span class="badge good">+7.5%</span></td>
+            <td>18</td>
+            <td>35</td>
+            <td><span class="badge risk">-17</span></td>
+            <td>231,933</td>
+          </tr>
+          <tr>
+            <td class="account">卢旺达</td>
+            <td>427</td>
+            <td>170</td>
+            <td><span class="badge good">+151.2%</span></td>
+            <td>2</td>
+            <td>2</td>
+            <td><span class="badge">0</span></td>
+            <td>6,376</td>
+          </tr>
+          <tr>
+            <td class="account">哥伦比亚</td>
+            <td>222</td>
+            <td>242</td>
+            <td><span class="badge risk">-8.3%</span></td>
+            <td>6</td>
+            <td>2</td>
+            <td><span class="badge good">+4</span></td>
+            <td>1,402</td>
+          </tr>
+          <tr>
+            <td class="account">摩洛哥</td>
+            <td>145</td>
+            <td>60</td>
+            <td><span class="badge good">+141.7%</span></td>
+            <td>6</td>
+            <td>24</td>
+            <td><span class="badge risk">-18</span></td>
+            <td>85,488</td>
+          </tr>
+          <tr>
+            <td class="account">马来西亚</td>
+            <td>81</td>
+            <td>82</td>
+            <td><span class="badge risk">-1.2%</span></td>
+            <td>2</td>
+            <td>1</td>
+            <td><span class="badge good">+1</span></td>
+            <td>2,494</td>
+          </tr>
+          <tr>
+            <td class="account">突尼斯</td>
+            <td>46</td>
+            <td>86</td>
+            <td><span class="badge risk">-46.5%</span></td>
+            <td>0</td>
+            <td>1</td>
+            <td><span class="badge risk">-1</span></td>
+            <td>2,422</td>
+          </tr>
+            </tbody>
+            <tfoot>
+          <tr>
+            <th scope="row">合计 / Total</th>
+            <td>505,653</td>
+            <td>839,503</td>
+            <td><span class="badge risk">-39.8%</span></td>
+            <td>1,665</td>
+            <td>1,247</td>
+            <td><span class="badge good">+418</span></td>
+            <td>2,550,245</td>
+          </tr>
+            </tfoot>
+          </table>
+        </div>
+      </section>
+    </section>
+    <section class="week-panel" data-week="2026-11-02_2026-11-08" hidden>
+      <div class="meta-strip">
+        <span class="pill">2026年11月2日–8日</span>
+        <span class="pill">2–8 November 2026</span>
+        <span class="pill">2026-11-02 – 2026-11-08</span>
+        <span class="pill">对比周 / Vs 2026-10-26 – 2026-11-01</span>
+        <span class="pill">27 个主页 / 27 pages</span>
+        <span class="pill">周一至周日 · 美国太平洋时间 / Mon–Sun, US Pacific</span>
+      </div>
+      <p class="source">数据来源 / Source: Delivered in chat on 2026-11-16 10:23 Asia/Shanghai</p>
+      <section class="grid kpis" aria-label="2026年11月2日–8日">
+        <article class="card kpi">
+        <div class="label"><span class="bi"><span>曝光</span><span class="en">Views</span></span></div>
+        <div class="value">839,503</div>
+        <div class="delta">上周 / Prev. week 894,332</div>
+      </article>
+<article class="card kpi">
+        <div class="label"><span class="bi"><span>周环比</span><span class="en">Week over Week</span></span></div>
+        <div class="value down">-6.1%</div>
+        <div class="delta down">对比 / Vs 2026-10-26 – 2026-11-01</div>
+      </article>
+<article class="card kpi">
+        <div class="label"><span class="bi"><span>新增关注</span><span class="en">New Follows</span></span></div>
+        <div class="value">2,163</div>
+        <div class="delta">本周新增 / New this week</div>
+      </article>
+<article class="card kpi">
+        <div class="label"><span class="bi"><span>取关</span><span class="en">Unfollows</span></span></div>
+        <div class="value">1,211</div>
+        <div class="delta">本周取关 / Unfollows this week</div>
+      </article>
+<article class="card kpi">
+        <div class="label"><span class="bi"><span>净增关注</span><span class="en">Net Follows</span></span></div>
+        <div class="value up">+952</div>
+        <div class="delta up">新增 2,163 · 取关 1,211</div>
+      </article>
+<article class="card kpi">
+        <div class="label"><span class="bi"><span>总关注</span><span class="en">Total Followers</span></span></div>
+        <div class="value">2,552,119</div>
+        <div class="delta">该周最后一天 / Last day of the week</div>
+      </article>
+      </section>
+      <section class="card panel">
+        <div class="panel-head">
+          <h2>本周要点 / Highlights</h2>
+        </div>
+        <p class="highlight">在本周 Views 至少 2,000 的主页里，涨得最多的是喀麦隆（+46.3%），其次是尼日利亚（+23.7%）和菲律宾（+15.5%）。降得最多的是全球页（-73.9%）和肯尼亚（-67.9%）。津巴布韦从 6,206 降到 1,234，跌了 80.1%。有 12 个主页取关比新增多。净减最多的是巴基斯坦（新增 14、取关 54，净减 40），其次是科特迪瓦（净减 28）、摩洛哥（净减 27）和加纳（净减 25）。尼日利亚 Views 涨了，但取关 177 比新增 173 略多。</p>
+      </section>
+      <section class="card panel">
+        <div class="panel-head">
+          <h2>分主页明细 / Page Breakdown</h2>
+          <span class="hint">27 个主页，列与顺序与已交付周报一致 / 27 pages, same columns and order as the delivered report</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption class="sr">2026年11月2日–8日，27 个主页</caption>
+            <thead>
+              <tr>
+                <th scope="col"><span class="bi"><span>国家/地区</span><span class="en">Country</span></span></th>
+                <th scope="col"><span class="bi"><span>曝光</span><span class="en">Views</span></span></th>
+                <th scope="col"><span class="bi"><span>上周曝光</span><span class="en">Prev. Views</span></span></th>
+                <th scope="col"><span class="bi"><span>周环比</span><span class="en">WoW</span></span></th>
+                <th scope="col"><span class="bi"><span>新增关注</span><span class="en">New Follows</span></span></th>
+                <th scope="col"><span class="bi"><span>取关</span><span class="en">Unfollows</span></span></th>
+                <th scope="col"><span class="bi"><span>净增关注</span><span class="en">Net Follows</span></span></th>
+                <th scope="col"><span class="bi"><span>总关注</span><span class="en">Total Followers</span></span></th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr>
+            <td class="account">孟加拉</td>
+            <td>448,625</td>
+            <td>433,086</td>
+            <td><span class="badge good">+3.6%</span></td>
+            <td>737</td>
+            <td>190</td>
+            <td><span class="badge good">+547</span></td>
+            <td>222,659</td>
+          </tr>
+          <tr>
+            <td class="account">印度</td>
+            <td>190,856</td>
+            <td>181,554</td>
+            <td><span class="badge good">+5.1%</span></td>
+            <td>276</td>
+            <td>172</td>
+            <td><span class="badge good">+104</span></td>
+            <td>245,841</td>
+          </tr>
+          <tr>
+            <td class="account">尼日利亚</td>
+            <td>51,102</td>
+            <td>41,312</td>
+            <td><span class="badge good">+23.7%</span></td>
+            <td>173</td>
+            <td>177</td>
+            <td><span class="badge risk">-4</span></td>
+            <td>278,750</td>
+          </tr>
+          <tr>
+            <td class="account">乌干达</td>
+            <td>50,131</td>
+            <td>62,332</td>
+            <td><span class="badge risk">-19.6%</span></td>
+            <td>129</td>
+            <td>39</td>
+            <td><span class="badge good">+90</span></td>
+            <td>95,391</td>
+          </tr>
+          <tr>
+            <td class="account">菲律宾</td>
+            <td>24,518</td>
+            <td>21,230</td>
+            <td><span class="badge good">+15.5%</span></td>
+            <td>266</td>
+            <td>62</td>
+            <td><span class="badge good">+204</span></td>
+            <td>81,235</td>
+          </tr>
+          <tr>
+            <td class="account">肯尼亚</td>
+            <td>18,901</td>
+            <td>58,855</td>
+            <td><span class="badge risk">-67.9%</span></td>
+            <td>125</td>
+            <td>82</td>
+            <td><span class="badge good">+43</span></td>
+            <td>160,036</td>
+          </tr>
+          <tr>
+            <td class="account">埃及</td>
+            <td>13,820</td>
+            <td>16,557</td>
+            <td><span class="badge risk">-16.5%</span></td>
+            <td>100</td>
+            <td>68</td>
+            <td><span class="badge good">+32</span></td>
+            <td>262,794</td>
+          </tr>
+          <tr>
+            <td class="account">全球</td>
+            <td>11,401</td>
+            <td>43,607</td>
+            <td><span class="badge risk">-73.9%</span></td>
+            <td>187</td>
+            <td>106</td>
+            <td><span class="badge good">+81</span></td>
+            <td>138,090</td>
+          </tr>
+          <tr>
+            <td class="account">喀麦隆</td>
+            <td>8,897</td>
+            <td>6,082</td>
+            <td><span class="badge good">+46.3%</span></td>
+            <td>19</td>
+            <td>15</td>
+            <td><span class="badge good">+4</span></td>
+            <td>52,849</td>
+          </tr>
+          <tr>
+            <td class="account">泰国</td>
+            <td>2,723</td>
+            <td>2,917</td>
+            <td><span class="badge risk">-6.7%</span></td>
+            <td>23</td>
+            <td>18</td>
+            <td><span class="badge good">+5</span></td>
+            <td>37,340</td>
+          </tr>
+          <tr>
+            <td class="account">巴基斯坦</td>
+            <td>2,510</td>
+            <td>3,427</td>
+            <td><span class="badge risk">-26.8%</span></td>
+            <td>14</td>
+            <td>54</td>
+            <td><span class="badge risk">-40</span></td>
+            <td>179,689</td>
+          </tr>
+          <tr>
+            <td class="account">加纳</td>
+            <td>2,404</td>
+            <td>2,886</td>
+            <td><span class="badge risk">-16.7%</span></td>
+            <td>9</td>
+            <td>34</td>
+            <td><span class="badge risk">-25</span></td>
+            <td>157,351</td>
+          </tr>
+          <tr>
+            <td class="account">埃塞俄比亚</td>
+            <td>2,239</td>
+            <td>2,795</td>
+            <td><span class="badge risk">-19.9%</span></td>
+            <td>12</td>
+            <td>17</td>
+            <td><span class="badge risk">-5</span></td>
+            <td>87,918</td>
+          </tr>
+          <tr>
+            <td class="account">印尼</td>
+            <td>1,704</td>
+            <td>1,573</td>
+            <td><span class="badge good">+8.3%</span></td>
+            <td>9</td>
+            <td>20</td>
+            <td><span class="badge risk">-11</span></td>
+            <td>67,613</td>
+          </tr>
+          <tr>
+            <td class="account">坦桑尼亚</td>
+            <td>1,650</td>
+            <td>1,489</td>
+            <td><span class="badge good">+10.8%</span></td>
+            <td>7</td>
+            <td>16</td>
+            <td><span class="badge risk">-9</span></td>
+            <td>73,382</td>
+          </tr>
+          <tr>
+            <td class="account">赞比亚</td>
+            <td>1,517</td>
+            <td>1,106</td>
+            <td><span class="badge good">+37.2%</span></td>
+            <td>19</td>
+            <td>21</td>
+            <td><span class="badge risk">-2</span></td>
+            <td>49,187</td>
+          </tr>
+          <tr>
+            <td class="account">玻利维亚</td>
+            <td>1,454</td>
+            <td>994</td>
+            <td><span class="badge good">+46.3%</span></td>
+            <td>3</td>
+            <td>3</td>
+            <td><span class="badge">0</span></td>
+            <td>2,477</td>
+          </tr>
+          <tr>
+            <td class="account">缅甸</td>
+            <td>1,381</td>
+            <td>1,358</td>
+            <td><span class="badge good">+1.7%</span></td>
+            <td>8</td>
+            <td>3</td>
+            <td><span class="badge good">+5</span></td>
+            <td>5,771</td>
+          </tr>
+          <tr>
+            <td class="account">津巴布韦</td>
+            <td>1,234</td>
+            <td>6,206</td>
+            <td><span class="badge risk">-80.1%</span></td>
+            <td>6</td>
+            <td>7</td>
+            <td><span class="badge risk">-1</span></td>
+            <td>1,535</td>
+          </tr>
+          <tr>
+            <td class="account">阿尔及利亚</td>
+            <td>860</td>
+            <td>785</td>
+            <td><span class="badge good">+9.6%</span></td>
+            <td>6</td>
+            <td>21</td>
+            <td><span class="badge risk">-15</span></td>
+            <td>17,440</td>
+          </tr>
+          <tr>
+            <td class="account">厄瓜多尔</td>
+            <td>497</td>
+            <td>946</td>
+            <td><span class="badge risk">-47.5%</span></td>
+            <td>4</td>
+            <td>1</td>
+            <td><span class="badge good">+3</span></td>
+            <td>4,358</td>
+          </tr>
+          <tr>
+            <td class="account">科特迪瓦</td>
+            <td>439</td>
+            <td>1,298</td>
+            <td><span class="badge risk">-66.2%</span></td>
+            <td>15</td>
+            <td>43</td>
+            <td><span class="badge risk">-28</span></td>
+            <td>232,085</td>
+          </tr>
+          <tr>
+            <td class="account">哥伦比亚</td>
+            <td>242</td>
+            <td>788</td>
+            <td><span class="badge risk">-69.3%</span></td>
+            <td>5</td>
+            <td>2</td>
+            <td><span class="badge good">+3</span></td>
+            <td>1,398</td>
+          </tr>
+          <tr>
+            <td class="account">卢旺达</td>
+            <td>170</td>
+            <td>776</td>
+            <td><span class="badge risk">-78.1%</span></td>
+            <td>2</td>
+            <td>4</td>
+            <td><span class="badge risk">-2</span></td>
+            <td>6,377</td>
+          </tr>
+          <tr>
+            <td class="account">突尼斯</td>
+            <td>86</td>
+            <td>75</td>
+            <td><span class="badge good">+14.7%</span></td>
+            <td>1</td>
+            <td>1</td>
+            <td><span class="badge">0</span></td>
+            <td>2,424</td>
+          </tr>
+          <tr>
+            <td class="account">马来西亚</td>
+            <td>82</td>
+            <td>30</td>
+            <td><span class="badge good">+173.3%</span></td>
+            <td>2</td>
+            <td>2</td>
+            <td><span class="badge">0</span></td>
+            <td>2,494</td>
+          </tr>
+          <tr>
+            <td class="account">摩洛哥</td>
+            <td>60</td>
+            <td>268</td>
+            <td><span class="badge risk">-77.6%</span></td>
+            <td>6</td>
+            <td>33</td>
+            <td><span class="badge risk">-27</span></td>
+            <td>85,635</td>
+          </tr>
+            </tbody>
+            <tfoot>
+          <tr>
+            <th scope="row">合计 / Total</th>
+            <td>839,503</td>
+            <td>894,332</td>
+            <td><span class="badge risk">-6.1%</span></td>
+            <td>2,163</td>
+            <td>1,211</td>
+            <td><span class="badge good">+952</span></td>
+            <td>2,552,119</td>
+          </tr>
+            </tfoot>
+          </table>
+        </div>
+      </section>
+    </section>
+
+    <section class="card panel">
+      <div class="panel-head">
+        <h2>统计口径 / Methodology</h2>
+      </div>
+      <p class="method">本报告只统计已结束的完整 Meta 周（周一至周日，美国太平洋时间）。若北京时间周一上午跑批时太平洋周日尚未结束，则回溯到上一个已结束的周一至周日。Views 为 lifetime post_media_view 在该周内的增量口径，与已发送的周报一致。总关注为该周最后一天的关注数。“已交付周报”数据未经重新计算，请原样使用，不要改动任何数字。</p>
+    </section>
+
+    <div class="footer">
+      <a class="back" href="../../index.html">每日数据看板</a>
+      <a class="back" href="../../posts.html">每日发帖看板</a>
+      <a class="back" href="data.json">data.json</a>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var latest = document.body.getAttribute("data-latest");
+      document.body.classList.add("js");
+      var pills = Array.prototype.slice.call(document.querySelectorAll(".week-pill"));
+      function known(id) {
+        return pills.some(function (pill) { return pill.getAttribute("data-week-btn") === id; });
+      }
+      function show(id) {
+        if (!known(id)) id = latest;
+        var panels = document.querySelectorAll(".week-panel");
+        for (var i = 0; i < panels.length; i++) {
+          panels[i].hidden = panels[i].getAttribute("data-week") !== id;
+        }
+        for (var j = 0; j < pills.length; j++) {
+          var on = pills[j].getAttribute("data-week-btn") === id;
+          pills[j].classList.toggle("on", on);
+          if (on) pills[j].setAttribute("aria-current", "page");
+          else pills[j].removeAttribute("aria-current");
+        }
+      }
+      document.getElementById("weekNav").addEventListener("click", function (event) {
+        var link = event.target.closest("a");
+        if (!link || !document.getElementById("weekNav").contains(link)) return;
+        var id = link.id === "latestLink" ? latest : link.getAttribute("data-week-btn");
+        if (!id) return;
+        event.preventDefault();
+        show(id);
+        if (window.history && history.replaceState) history.replaceState(null, "", "#week-" + id);
+      });
+      var fromHash = (location.hash || "").replace(/^#week-/, "");
+      show(fromHash || latest);
+    })();
+  </script>
+</body>
+</html>
