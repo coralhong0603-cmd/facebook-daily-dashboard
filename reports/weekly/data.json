@@ -1,0 +1,887 @@
+{
+  "title_zh": "Carlcare Facebook 周报",
+  "title_en": "Carlcare Facebook Weekly Report",
+  "methodology_zh": "本报告只统计已结束的完整 Meta 周（周一至周日，美国太平洋时间）。若北京时间周一上午跑批时太平洋周日尚未结束，则回溯到上一个已结束的周一至周日。Views 为 lifetime post_media_view 在该周内的增量口径，与已发送的周报一致。总关注为该周最后一天的关注数。“已交付周报”数据未经重新计算，请原样使用，不要改动任何数字。",
+  "latest_week_id": "2026-11-16_2026-11-22",
+  "page_count": 27,
+  "weeks": [
+    {
+      "id": "2026-11-16_2026-11-22",
+      "label_zh": "2026年11月16日–22日",
+      "label_en": "16–22 November 2026",
+      "start": "2026-11-16",
+      "end": "2026-11-22",
+      "prev_start": "2026-11-09",
+      "prev_end": "2026-11-15",
+      "source": "Delivered in chat on 2026-11-30 10:24 Asia/Shanghai (t203s898)",
+      "totals": {
+        "views": 450044,
+        "prev_views": 505653,
+        "wow_pct": -11.0,
+        "new_follows": 1324,
+        "unfollows": 1442,
+        "net_follows": -118,
+        "followers_total": 2548772
+      },
+      "rows": [
+        {
+          "country_zh": "印度",
+          "views": 234255,
+          "prev_views": 236648,
+          "wow_pct": -1.0,
+          "new_follows": 53,
+          "unfollows": 225,
+          "net_follows": -172,
+          "followers_total": 245246
+        },
+        {
+          "country_zh": "孟加拉",
+          "views": 37158,
+          "prev_views": 82246,
+          "wow_pct": -54.8,
+          "new_follows": 138,
+          "unfollows": 209,
+          "net_follows": -71,
+          "followers_total": 222255
+        },
+        {
+          "country_zh": "乌干达",
+          "views": 36606,
+          "prev_views": 44051,
+          "wow_pct": -16.9,
+          "new_follows": 133,
+          "unfollows": 69,
+          "net_follows": 64,
+          "followers_total": 95524
+        },
+        {
+          "country_zh": "尼日利亚",
+          "views": 31747,
+          "prev_views": 6923,
+          "wow_pct": 358.6,
+          "new_follows": 142,
+          "unfollows": 201,
+          "net_follows": -59,
+          "followers_total": 278107
+        },
+        {
+          "country_zh": "喀麦隆",
+          "views": 17702,
+          "prev_views": 9387,
+          "wow_pct": 88.6,
+          "new_follows": 42,
+          "unfollows": 28,
+          "net_follows": 14,
+          "followers_total": 52767
+        },
+        {
+          "country_zh": "菲律宾",
+          "views": 16836,
+          "prev_views": 15088,
+          "wow_pct": 11.6,
+          "new_follows": 142,
+          "unfollows": 63,
+          "net_follows": 79,
+          "followers_total": 81279
+        },
+        {
+          "country_zh": "全球",
+          "views": 14238,
+          "prev_views": 9437,
+          "wow_pct": 50.9,
+          "new_follows": 213,
+          "unfollows": 111,
+          "net_follows": 102,
+          "followers_total": 138192
+        },
+        {
+          "country_zh": "肯尼亚",
+          "views": 11869,
+          "prev_views": 4989,
+          "wow_pct": 137.9,
+          "new_follows": 68,
+          "unfollows": 80,
+          "net_follows": -12,
+          "followers_total": 159735
+        },
+        {
+          "country_zh": "埃及",
+          "views": 8630,
+          "prev_views": 20044,
+          "wow_pct": -56.9,
+          "new_follows": 101,
+          "unfollows": 103,
+          "net_follows": -2,
+          "followers_total": 262353
+        },
+        {
+          "country_zh": "巴基斯坦",
+          "views": 6180,
+          "prev_views": 3993,
+          "wow_pct": 54.8,
+          "new_follows": 22,
+          "unfollows": 63,
+          "net_follows": -41,
+          "followers_total": 179376
+        },
+        {
+          "country_zh": "缅甸",
+          "views": 5643,
+          "prev_views": 1619,
+          "wow_pct": 248.5,
+          "new_follows": 11,
+          "unfollows": 3,
+          "net_follows": 8,
+          "followers_total": 5776
+        },
+        {
+          "country_zh": "赞比亚",
+          "views": 4866,
+          "prev_views": 51615,
+          "wow_pct": -90.6,
+          "new_follows": 29,
+          "unfollows": 35,
+          "net_follows": -6,
+          "followers_total": 49365
+        },
+        {
+          "country_zh": "玻利维亚",
+          "views": 4235,
+          "prev_views": 2129,
+          "wow_pct": 98.9,
+          "new_follows": 27,
+          "unfollows": 6,
+          "net_follows": 21,
+          "followers_total": 2501
+        },
+        {
+          "country_zh": "津巴布韦",
+          "views": 3968,
+          "prev_views": 1007,
+          "wow_pct": 294.0,
+          "new_follows": 31,
+          "unfollows": 5,
+          "net_follows": 26,
+          "followers_total": 1563
+        },
+        {
+          "country_zh": "印尼",
+          "views": 3162,
+          "prev_views": 1790,
+          "wow_pct": 76.6,
+          "new_follows": 30,
+          "unfollows": 29,
+          "net_follows": 1,
+          "followers_total": 67444
+        },
+        {
+          "country_zh": "加纳",
+          "views": 2980,
+          "prev_views": 6027,
+          "wow_pct": -50.6,
+          "new_follows": 17,
+          "unfollows": 41,
+          "net_follows": -24,
+          "followers_total": 157225
+        },
+        {
+          "country_zh": "泰国",
+          "views": 2642,
+          "prev_views": 2664,
+          "wow_pct": -0.8,
+          "new_follows": 27,
+          "unfollows": 20,
+          "net_follows": 7,
+          "followers_total": 37302
+        },
+        {
+          "country_zh": "厄瓜多尔",
+          "views": 1726,
+          "prev_views": 684,
+          "wow_pct": 152.3,
+          "new_follows": 18,
+          "unfollows": 2,
+          "net_follows": 16,
+          "followers_total": 4382
+        },
+        {
+          "country_zh": "埃塞俄比亚",
+          "views": 1622,
+          "prev_views": 1727,
+          "wow_pct": -6.1,
+          "new_follows": 25,
+          "unfollows": 32,
+          "net_follows": -7,
+          "followers_total": 87815
+        },
+        {
+          "country_zh": "坦桑尼亚",
+          "views": 1252,
+          "prev_views": 1470,
+          "wow_pct": -14.8,
+          "new_follows": 3,
+          "unfollows": 12,
+          "net_follows": -9,
+          "followers_total": 73300
+        },
+        {
+          "country_zh": "阿尔及利亚",
+          "views": 934,
+          "prev_views": 722,
+          "wow_pct": 29.4,
+          "new_follows": 21,
+          "unfollows": 16,
+          "net_follows": 5,
+          "followers_total": 17379
+        },
+        {
+          "country_zh": "哥伦比亚",
+          "views": 640,
+          "prev_views": 222,
+          "wow_pct": 188.3,
+          "new_follows": 4,
+          "unfollows": 3,
+          "net_follows": 1,
+          "followers_total": 1403
+        },
+        {
+          "country_zh": "卢旺达",
+          "views": 387,
+          "prev_views": 427,
+          "wow_pct": -9.4,
+          "new_follows": 3,
+          "unfollows": 1,
+          "net_follows": 2,
+          "followers_total": 6382
+        },
+        {
+          "country_zh": "科特迪瓦",
+          "views": 330,
+          "prev_views": 472,
+          "wow_pct": -30.1,
+          "new_follows": 14,
+          "unfollows": 43,
+          "net_follows": -29,
+          "followers_total": 231806
+        },
+        {
+          "country_zh": "摩洛哥",
+          "views": 319,
+          "prev_views": 145,
+          "wow_pct": 120.0,
+          "new_follows": 9,
+          "unfollows": 38,
+          "net_follows": -29,
+          "followers_total": 85384
+        },
+        {
+          "country_zh": "突尼斯",
+          "views": 107,
+          "prev_views": 46,
+          "wow_pct": 132.6,
+          "new_follows": 0,
+          "unfollows": 2,
+          "net_follows": -2,
+          "followers_total": 2417
+        },
+        {
+          "country_zh": "马来西亚",
+          "views": 10,
+          "prev_views": 81,
+          "wow_pct": -87.7,
+          "new_follows": 1,
+          "unfollows": 2,
+          "net_follows": -1,
+          "followers_total": 2494
+        }
+      ],
+      "highlights_zh": "在本周 Views 不低于 2,000 的主页中，涨幅最大的是尼日利亚（6,923 → 31,747，+358.6%）、津巴布韦（1,007 → 3,968，+294.0%）、缅甸（1,619 → 5,643，+248.5%）。跌幅最大的是赞比亚（51,615 → 4,866，-90.6%）、埃及（20,044 → 8,630，-56.9%）、孟加拉（82,246 → 37,158，-54.8%）。取关超过新增关注的主页共 14 个，净减最多的是印度（新增 53、取关 225，净增 -172）、孟加拉（新增 138、取关 209，净增 -71）、尼日利亚（新增 142、取关 201，净增 -59）。"
+    },
+    {
+      "id": "2026-11-09_2026-11-15",
+      "label_zh": "2026年11月9日–15日",
+      "label_en": "9–15 November 2026",
+      "start": "2026-11-09",
+      "end": "2026-11-15",
+      "prev_start": "2026-11-02",
+      "prev_end": "2026-11-08",
+      "source": "Delivered in chat on 2026-11-23 10:16 Asia/Shanghai",
+      "totals": {
+        "views": 505653,
+        "prev_views": 839503,
+        "wow_pct": -39.8,
+        "new_follows": 1665,
+        "unfollows": 1247,
+        "net_follows": 418,
+        "followers_total": 2550245
+      },
+      "rows": [
+        {
+          "country_zh": "印度",
+          "views": 236648,
+          "prev_views": 190856,
+          "wow_pct": 24.0,
+          "new_follows": 123,
+          "unfollows": 179,
+          "net_follows": -56,
+          "followers_total": 245549
+        },
+        {
+          "country_zh": "孟加拉",
+          "views": 82246,
+          "prev_views": 448625,
+          "wow_pct": -81.7,
+          "new_follows": 265,
+          "unfollows": 192,
+          "net_follows": 73,
+          "followers_total": 222481
+        },
+        {
+          "country_zh": "赞比亚",
+          "views": 51615,
+          "prev_views": 1517,
+          "wow_pct": 3302.4,
+          "new_follows": 252,
+          "unfollows": 16,
+          "net_follows": 236,
+          "followers_total": 49398
+        },
+        {
+          "country_zh": "乌干达",
+          "views": 44051,
+          "prev_views": 50131,
+          "wow_pct": -12.1,
+          "new_follows": 197,
+          "unfollows": 44,
+          "net_follows": 153,
+          "followers_total": 95493
+        },
+        {
+          "country_zh": "埃及",
+          "views": 20044,
+          "prev_views": 13820,
+          "wow_pct": 45.0,
+          "new_follows": 150,
+          "unfollows": 93,
+          "net_follows": 57,
+          "followers_total": 262505
+        },
+        {
+          "country_zh": "菲律宾",
+          "views": 15088,
+          "prev_views": 24518,
+          "wow_pct": -38.5,
+          "new_follows": 143,
+          "unfollows": 66,
+          "net_follows": 77,
+          "followers_total": 81246
+        },
+        {
+          "country_zh": "全球",
+          "views": 9437,
+          "prev_views": 11401,
+          "wow_pct": -17.2,
+          "new_follows": 211,
+          "unfollows": 81,
+          "net_follows": 130,
+          "followers_total": 138137
+        },
+        {
+          "country_zh": "喀麦隆",
+          "views": 9387,
+          "prev_views": 8897,
+          "wow_pct": 5.5,
+          "new_follows": 31,
+          "unfollows": 29,
+          "net_follows": 2,
+          "followers_total": 52798
+        },
+        {
+          "country_zh": "尼日利亚",
+          "views": 6923,
+          "prev_views": 51102,
+          "wow_pct": -86.5,
+          "new_follows": 69,
+          "unfollows": 208,
+          "net_follows": -139,
+          "followers_total": 278347
+        },
+        {
+          "country_zh": "加纳",
+          "views": 6027,
+          "prev_views": 2404,
+          "wow_pct": 150.7,
+          "new_follows": 38,
+          "unfollows": 39,
+          "net_follows": -1,
+          "followers_total": 157280
+        },
+        {
+          "country_zh": "肯尼亚",
+          "views": 4989,
+          "prev_views": 18901,
+          "wow_pct": -73.6,
+          "new_follows": 32,
+          "unfollows": 66,
+          "net_follows": -34,
+          "followers_total": 159847
+        },
+        {
+          "country_zh": "巴基斯坦",
+          "views": 3993,
+          "prev_views": 2510,
+          "wow_pct": 59.1,
+          "new_follows": 17,
+          "unfollows": 49,
+          "net_follows": -32,
+          "followers_total": 179510
+        },
+        {
+          "country_zh": "泰国",
+          "views": 2664,
+          "prev_views": 2723,
+          "wow_pct": -2.2,
+          "new_follows": 23,
+          "unfollows": 19,
+          "net_follows": 4,
+          "followers_total": 37317
+        },
+        {
+          "country_zh": "玻利维亚",
+          "views": 2129,
+          "prev_views": 1454,
+          "wow_pct": 46.4,
+          "new_follows": 8,
+          "unfollows": 2,
+          "net_follows": 6,
+          "followers_total": 2483
+        },
+        {
+          "country_zh": "印尼",
+          "views": 1790,
+          "prev_views": 1704,
+          "wow_pct": 5.0,
+          "new_follows": 16,
+          "unfollows": 33,
+          "net_follows": -17,
+          "followers_total": 67510
+        },
+        {
+          "country_zh": "埃塞俄比亚",
+          "views": 1727,
+          "prev_views": 2239,
+          "wow_pct": -22.9,
+          "new_follows": 11,
+          "unfollows": 26,
+          "net_follows": -15,
+          "followers_total": 87837
+        },
+        {
+          "country_zh": "缅甸",
+          "views": 1619,
+          "prev_views": 1381,
+          "wow_pct": 17.2,
+          "new_follows": 7,
+          "unfollows": 4,
+          "net_follows": 3,
+          "followers_total": 5768
+        },
+        {
+          "country_zh": "坦桑尼亚",
+          "views": 1470,
+          "prev_views": 1650,
+          "wow_pct": -10.9,
+          "new_follows": 3,
+          "unfollows": 15,
+          "net_follows": -12,
+          "followers_total": 73321
+        },
+        {
+          "country_zh": "津巴布韦",
+          "views": 1007,
+          "prev_views": 1234,
+          "wow_pct": -18.4,
+          "new_follows": 6,
+          "unfollows": 5,
+          "net_follows": 1,
+          "followers_total": 1535
+        },
+        {
+          "country_zh": "阿尔及利亚",
+          "views": 722,
+          "prev_views": 860,
+          "wow_pct": -16.0,
+          "new_follows": 18,
+          "unfollows": 14,
+          "net_follows": 4,
+          "followers_total": 17401
+        },
+        {
+          "country_zh": "厄瓜多尔",
+          "views": 684,
+          "prev_views": 497,
+          "wow_pct": 37.6,
+          "new_follows": 11,
+          "unfollows": 2,
+          "net_follows": 9,
+          "followers_total": 4367
+        },
+        {
+          "country_zh": "科特迪瓦",
+          "views": 472,
+          "prev_views": 439,
+          "wow_pct": 7.5,
+          "new_follows": 18,
+          "unfollows": 35,
+          "net_follows": -17,
+          "followers_total": 231933
+        },
+        {
+          "country_zh": "卢旺达",
+          "views": 427,
+          "prev_views": 170,
+          "wow_pct": 151.2,
+          "new_follows": 2,
+          "unfollows": 2,
+          "net_follows": 0,
+          "followers_total": 6376
+        },
+        {
+          "country_zh": "哥伦比亚",
+          "views": 222,
+          "prev_views": 242,
+          "wow_pct": -8.3,
+          "new_follows": 6,
+          "unfollows": 2,
+          "net_follows": 4,
+          "followers_total": 1402
+        },
+        {
+          "country_zh": "摩洛哥",
+          "views": 145,
+          "prev_views": 60,
+          "wow_pct": 141.7,
+          "new_follows": 6,
+          "unfollows": 24,
+          "net_follows": -18,
+          "followers_total": 85488
+        },
+        {
+          "country_zh": "马来西亚",
+          "views": 81,
+          "prev_views": 82,
+          "wow_pct": -1.2,
+          "new_follows": 2,
+          "unfollows": 1,
+          "net_follows": 1,
+          "followers_total": 2494
+        },
+        {
+          "country_zh": "突尼斯",
+          "views": 46,
+          "prev_views": 86,
+          "wow_pct": -46.5,
+          "new_follows": 0,
+          "unfollows": 1,
+          "net_follows": -1,
+          "followers_total": 2422
+        }
+      ],
+      "highlights_zh": "在本周 Views 至少 2,000 的主页里，涨得最多的是赞比亚（1,517 涨到 51,615，+3302.4%），其次是加纳（+150.7%）和巴基斯坦（+59.1%）。降得最多的是尼日利亚（51,102 降到 6,923，-86.5%）、孟加拉（448,625 降到 82,246，-81.7%）和肯尼亚（-73.6%）。有 11 个主页取关比新增多。净减最多的是尼日利亚（新增 69、取关 208，净减 139），其次是印度（净减 56）、肯尼亚（净减 34）和巴基斯坦（净减 32）。印度本周 Views 涨了 24.0%，但取关 179 比新增 123 多。"
+    },
+    {
+      "id": "2026-11-02_2026-11-08",
+      "label_zh": "2026年11月2日–8日",
+      "label_en": "2–8 November 2026",
+      "start": "2026-11-02",
+      "end": "2026-11-08",
+      "prev_start": "2026-10-26",
+      "prev_end": "2026-11-01",
+      "source": "Delivered in chat on 2026-11-16 10:23 Asia/Shanghai",
+      "totals": {
+        "views": 839503,
+        "prev_views": 894332,
+        "wow_pct": -6.1,
+        "new_follows": 2163,
+        "unfollows": 1211,
+        "net_follows": 952,
+        "followers_total": 2552119
+      },
+      "rows": [
+        {
+          "country_zh": "孟加拉",
+          "views": 448625,
+          "prev_views": 433086,
+          "wow_pct": 3.6,
+          "new_follows": 737,
+          "unfollows": 190,
+          "net_follows": 547,
+          "followers_total": 222659
+        },
+        {
+          "country_zh": "印度",
+          "views": 190856,
+          "prev_views": 181554,
+          "wow_pct": 5.1,
+          "new_follows": 276,
+          "unfollows": 172,
+          "net_follows": 104,
+          "followers_total": 245841
+        },
+        {
+          "country_zh": "尼日利亚",
+          "views": 51102,
+          "prev_views": 41312,
+          "wow_pct": 23.7,
+          "new_follows": 173,
+          "unfollows": 177,
+          "net_follows": -4,
+          "followers_total": 278750
+        },
+        {
+          "country_zh": "乌干达",
+          "views": 50131,
+          "prev_views": 62332,
+          "wow_pct": -19.6,
+          "new_follows": 129,
+          "unfollows": 39,
+          "net_follows": 90,
+          "followers_total": 95391
+        },
+        {
+          "country_zh": "菲律宾",
+          "views": 24518,
+          "prev_views": 21230,
+          "wow_pct": 15.5,
+          "new_follows": 266,
+          "unfollows": 62,
+          "net_follows": 204,
+          "followers_total": 81235
+        },
+        {
+          "country_zh": "肯尼亚",
+          "views": 18901,
+          "prev_views": 58855,
+          "wow_pct": -67.9,
+          "new_follows": 125,
+          "unfollows": 82,
+          "net_follows": 43,
+          "followers_total": 160036
+        },
+        {
+          "country_zh": "埃及",
+          "views": 13820,
+          "prev_views": 16557,
+          "wow_pct": -16.5,
+          "new_follows": 100,
+          "unfollows": 68,
+          "net_follows": 32,
+          "followers_total": 262794
+        },
+        {
+          "country_zh": "全球",
+          "views": 11401,
+          "prev_views": 43607,
+          "wow_pct": -73.9,
+          "new_follows": 187,
+          "unfollows": 106,
+          "net_follows": 81,
+          "followers_total": 138090
+        },
+        {
+          "country_zh": "喀麦隆",
+          "views": 8897,
+          "prev_views": 6082,
+          "wow_pct": 46.3,
+          "new_follows": 19,
+          "unfollows": 15,
+          "net_follows": 4,
+          "followers_total": 52849
+        },
+        {
+          "country_zh": "泰国",
+          "views": 2723,
+          "prev_views": 2917,
+          "wow_pct": -6.7,
+          "new_follows": 23,
+          "unfollows": 18,
+          "net_follows": 5,
+          "followers_total": 37340
+        },
+        {
+          "country_zh": "巴基斯坦",
+          "views": 2510,
+          "prev_views": 3427,
+          "wow_pct": -26.8,
+          "new_follows": 14,
+          "unfollows": 54,
+          "net_follows": -40,
+          "followers_total": 179689
+        },
+        {
+          "country_zh": "加纳",
+          "views": 2404,
+          "prev_views": 2886,
+          "wow_pct": -16.7,
+          "new_follows": 9,
+          "unfollows": 34,
+          "net_follows": -25,
+          "followers_total": 157351
+        },
+        {
+          "country_zh": "埃塞俄比亚",
+          "views": 2239,
+          "prev_views": 2795,
+          "wow_pct": -19.9,
+          "new_follows": 12,
+          "unfollows": 17,
+          "net_follows": -5,
+          "followers_total": 87918
+        },
+        {
+          "country_zh": "印尼",
+          "views": 1704,
+          "prev_views": 1573,
+          "wow_pct": 8.3,
+          "new_follows": 9,
+          "unfollows": 20,
+          "net_follows": -11,
+          "followers_total": 67613
+        },
+        {
+          "country_zh": "坦桑尼亚",
+          "views": 1650,
+          "prev_views": 1489,
+          "wow_pct": 10.8,
+          "new_follows": 7,
+          "unfollows": 16,
+          "net_follows": -9,
+          "followers_total": 73382
+        },
+        {
+          "country_zh": "赞比亚",
+          "views": 1517,
+          "prev_views": 1106,
+          "wow_pct": 37.2,
+          "new_follows": 19,
+          "unfollows": 21,
+          "net_follows": -2,
+          "followers_total": 49187
+        },
+        {
+          "country_zh": "玻利维亚",
+          "views": 1454,
+          "prev_views": 994,
+          "wow_pct": 46.3,
+          "new_follows": 3,
+          "unfollows": 3,
+          "net_follows": 0,
+          "followers_total": 2477
+        },
+        {
+          "country_zh": "缅甸",
+          "views": 1381,
+          "prev_views": 1358,
+          "wow_pct": 1.7,
+          "new_follows": 8,
+          "unfollows": 3,
+          "net_follows": 5,
+          "followers_total": 5771
+        },
+        {
+          "country_zh": "津巴布韦",
+          "views": 1234,
+          "prev_views": 6206,
+          "wow_pct": -80.1,
+          "new_follows": 6,
+          "unfollows": 7,
+          "net_follows": -1,
+          "followers_total": 1535
+        },
+        {
+          "country_zh": "阿尔及利亚",
+          "views": 860,
+          "prev_views": 785,
+          "wow_pct": 9.6,
+          "new_follows": 6,
+          "unfollows": 21,
+          "net_follows": -15,
+          "followers_total": 17440
+        },
+        {
+          "country_zh": "厄瓜多尔",
+          "views": 497,
+          "prev_views": 946,
+          "wow_pct": -47.5,
+          "new_follows": 4,
+          "unfollows": 1,
+          "net_follows": 3,
+          "followers_total": 4358
+        },
+        {
+          "country_zh": "科特迪瓦",
+          "views": 439,
+          "prev_views": 1298,
+          "wow_pct": -66.2,
+          "new_follows": 15,
+          "unfollows": 43,
+          "net_follows": -28,
+          "followers_total": 232085
+        },
+        {
+          "country_zh": "哥伦比亚",
+          "views": 242,
+          "prev_views": 788,
+          "wow_pct": -69.3,
+          "new_follows": 5,
+          "unfollows": 2,
+          "net_follows": 3,
+          "followers_total": 1398
+        },
+        {
+          "country_zh": "卢旺达",
+          "views": 170,
+          "prev_views": 776,
+          "wow_pct": -78.1,
+          "new_follows": 2,
+          "unfollows": 4,
+          "net_follows": -2,
+          "followers_total": 6377
+        },
+        {
+          "country_zh": "突尼斯",
+          "views": 86,
+          "prev_views": 75,
+          "wow_pct": 14.7,
+          "new_follows": 1,
+          "unfollows": 1,
+          "net_follows": 0,
+          "followers_total": 2424
+        },
+        {
+          "country_zh": "马来西亚",
+          "views": 82,
+          "prev_views": 30,
+          "wow_pct": 173.3,
+          "new_follows": 2,
+          "unfollows": 2,
+          "net_follows": 0,
+          "followers_total": 2494
+        },
+        {
+          "country_zh": "摩洛哥",
+          "views": 60,
+          "prev_views": 268,
+          "wow_pct": -77.6,
+          "new_follows": 6,
+          "unfollows": 33,
+          "net_follows": -27,
+          "followers_total": 85635
+        }
+      ],
+      "highlights_zh": "在本周 Views 至少 2,000 的主页里，涨得最多的是喀麦隆（+46.3%），其次是尼日利亚（+23.7%）和菲律宾（+15.5%）。降得最多的是全球页（-73.9%）和肯尼亚（-67.9%）。津巴布韦从 6,206 降到 1,234，跌了 80.1%。有 12 个主页取关比新增多。净减最多的是巴基斯坦（新增 14、取关 54，净减 40），其次是科特迪瓦（净减 28）、摩洛哥（净减 27）和加纳（净减 25）。尼日利亚 Views 涨了，但取关 177 比新增 173 略多。"
+    }
+  ],
+  "daily_dashboard_url": "https://coralhong0603-cmd.github.io/facebook-daily-dashboard/",
+  "posts_dashboard_url": "https://coralhong0603-cmd.github.io/facebook-daily-dashboard/posts.html"
+}
